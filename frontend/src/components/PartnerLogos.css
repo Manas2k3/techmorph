@@ -1,0 +1,60 @@
+.partner-logos-section {
+    padding: 4rem 0;
+    background: white;
+    border-top: 1px solid var(--gray-100);
+    border-bottom: 1px solid var(--gray-100);
+}
+
+.partner-logos-title {
+    text-align: center;
+    color: var(--gray-500);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 3rem;
+}
+
+.partner-logos-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.partner-logos-track {
+    display: flex;
+    animation: slideLeft 30s linear infinite;
+}
+
+.partner-logo-item {
+    flex-shrink: 0;
+    margin: 0 2rem;
+    width: 8rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: grayscale(100%);
+    opacity: 0.6;
+    transition: all 0.3s;
+}
+
+.partner-logo-item:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+.partner-logo-item img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+@keyframes slideLeft {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}

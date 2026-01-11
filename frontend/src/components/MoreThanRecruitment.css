@@ -1,0 +1,70 @@
+.more-than-recruitment {
+    padding: 5rem 0;
+    background: white;
+}
+
+.more-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.more-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1.3;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+    .more-title {
+        font-size: 3rem;
+    }
+}
+
+.more-description {
+    font-size: 1.125rem;
+    color: var(--gray-600);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.more-description strong {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.more-values {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+@media (min-width: 768px) {
+    .more-values {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.value-item {
+    text-align: center;
+}
+
+.value-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.value-item h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.value-item p {
+    color: var(--gray-600);
+    line-height: 1.6;
+}

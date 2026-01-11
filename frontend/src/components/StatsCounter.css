@@ -1,0 +1,101 @@
+/* 🔥 RESET text color inside stats section */
+.stats-section {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, var(--gray-50) 0%, white 100%);
+    color: #000;
+    /* IMPORTANT: reset inherited white text */
+}
+
+.stats-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.stats-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+    .stats-title {
+        font-size: 3rem;
+    }
+}
+
+.stats-description {
+    font-size: 1.25rem;
+    color: var(--gray-600);
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* 🔥 FORCE text color on card */
+.stats-card {
+    background: white;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    color: #000;
+    /* IMPORTANT */
+}
+
+.stats-card:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.stat-icon-wrapper {
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* 🔥 ICON COLOR */
+.stats-card .stat-icon {
+    width: 3rem;
+    height: 3rem;
+    color: var(--info);
+}
+
+/* 🔥 NUMBER — HIGH SPECIFICITY FIX */
+.stats-section .stats-card .stat-number {
+    display: block;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #000 !important;
+    -webkit-text-fill-color: #000 !important;
+    opacity: 1 !important;
+    z-index: 10;
+    position: relative;
+    background: none !important;
+    visibility: visible !important;
+    margin-bottom: 0.75rem;
+}
+
+/* 🔥 LABEL */
+.stats-section .stats-card .stat-label {
+    color: var(--gray-600);
+    font-weight: 500;
+}
