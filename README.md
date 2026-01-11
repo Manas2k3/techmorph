@@ -30,5 +30,3 @@ Techmorph Solution is a high-performance IT staffing and Recruitment Process Out
 - **Professional RPO Modules**: Interactive process cards and staffing solutions.
 - **Automated Email Integration**: Real-time notifications for contact and job forms.
 
-Developed by **Techmorph Solution Team**.
-v1.3.0
